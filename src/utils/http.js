@@ -3,8 +3,8 @@ import errorCode from './errorCode';
 import {Message,Notification} from 'element-ui'
 import Vue from "vue";
 const httpInstance = axios.create({
-    baseURL: 'http://localhost:8080',
-    timeout: 120000
+    baseURL: '/api',
+    timeout: 3000
 });
 
 //axios请求拦截器

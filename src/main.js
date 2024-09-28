@@ -5,7 +5,7 @@ import axios from 'axios'
 import store from './store'
 import ElementUI from 'element-ui';
 import 'element-ui/lib/theme-chalk/index.css';
-import '@/assets/globalcss/config.css'
+
 
 
 Vue.config.productionTip = false
