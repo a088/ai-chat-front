@@ -1,13 +1,13 @@
 import Vue from 'vue'
 import VueRouter from 'vue-router'
-import XZechart from '@/views/XZechart.vue'
+import chat from '@/views/chat.vue'
 Vue.use(VueRouter)
 
 const routes = [
   {
     path: '/',
-    name: 'echart',
-    component: XZechart
+    name: 'chat',
+    component: chat
   }
 ]
 
